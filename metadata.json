@@ -1,0 +1,7 @@
+{
+  "name": "Elena Pilates Coach",
+  "description": "A premium Pilates at-home application with personalized coaching, progress tracking, and AI-driven technical corrections to enhance your practice.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
